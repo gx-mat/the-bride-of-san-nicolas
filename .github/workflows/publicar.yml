@@ -1,0 +1,24 @@
+# GitHub no acepta archivos de más de 100 MB en un repositorio. Los .zip llegan partidos a la rama "partes";
+# esto los une, comprueba que estén enteros y los publica en Releases.
+name: Publicar descargas
+on:
+  push:
+    branches: [partes]
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unir y comprobar
+        run: |
+          for n in Completa Liviana; do cat TheBrideOfSanNicolas_$n.zip.parte* > TheBrideOfSanNicolas_$n.zip; done
+          sha256sum -c sumas.txt
+      - name: Publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v=$(cat version.txt)
+          gh release create "$v" TheBrideOfSanNicolas_*.zip --target main --title "Demo $v" --notes "Versión completa (placa de video aparte, Vulkan) y liviana (placa integrada, OpenGL)." \
+            || gh release upload "$v" TheBrideOfSanNicolas_*.zip --clobber

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>The Bride of San Nicolás</title>
+<meta name="claude:search" content="Página de descarga de The Bride of San Nicolás, una demo gratuita de terror psicológico para Windows. Ofrece dos versiones, una completa para compus con placa de video y una liviana para placas integradas, y muestra controles, instalación y ayuda. Tiene fotos de noche con un colectivo viejo bajo la lluvia y descargas con forma de boleto.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Demo gratuita de terror psicológico para Windows. Cada 31, una mujer vestida de novia sube al último colectivo.">
+<meta property="og:title" content="The Bride of San Nicolás">
+<meta property="og:description" content="Cada 31, una mujer vestida de novia sube al último colectivo. Demo gratuita para Windows.">
+<meta property="og:image" content="img/compartir.jpg">
+<meta name="theme-color" content="#0f0c0a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--noche:#0f0c0a;--hueso:#f0e4c8;--papel:#e2cf9f;--tinta:#1f2c3a;--rojo:#a6332a;--gris:#b9ab90}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--noche);color:var(--hueso);font:17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,50px)}h3{font-size:25px}
+p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid #e8b45a;outline-offset:3px}
+.b{padding:clamp(48px,7vw,96px) max(5vw,18px)}.b>*{max-width:1180px;margin-inline:auto}
+.boton{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 26px;background:var(--rojo);color:#fff6e2;font-weight:700;font-size:18px;text-decoration:none;border-radius:3px}
+.boton:hover{background:#bf4034}
+
+header{position:relative;min-height:min(100svh,900px);display:flex;flex-direction:column;justify-content:space-between;isolation:isolate}
+header picture,header picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:75% 60%;z-index:-2}
+header::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0f0c0ae0,#0f0c0a66 45%,#0f0c0a00 65%),linear-gradient(0deg,#0f0c0a,#0f0c0a00 22%)}
+nav{display:flex;flex-wrap:wrap;gap:4px 26px;padding:16px max(5vw,18px,calc((100vw - 1180px)/2))}
+nav a{padding:10px 0;text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline}
+.titulo{padding:40px 18px clamp(56px,9vw,110px) max(5vw,18px,calc((100vw - 1180px)/2));max-width:calc(max(5vw,18px,calc((100vw - 1180px)/2)) + 640px);display:grid;gap:20px;justify-items:start}
+h1{font-size:clamp(44px,6.6vw,84px)}
+.titulo p{font-size:19px;max-width:38ch}.titulo small{font-size:15px;color:#d9ccb0}
+
+.leyenda{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 64px;align-items:end}
+.leyenda div{display:grid;gap:16px}
+.leyenda h2{max-width:13em}
+
+.papel{background:var(--papel);color:var(--tinta)}
+.papel>p{margin-top:14px}
+#sugerencia{margin-top:22px;padding:14px 18px;background:var(--tinta);color:#f6ecd2;max-width:1180px;border-radius:3px}
+.boletos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:30px}
+.boleto{display:grid;grid-template-columns:104px minmax(0,1fr);background:#f1e3bd;border:3px solid var(--tinta);outline:1px solid var(--tinta);outline-offset:-9px;box-shadow:0 10px 0 -4px #b79f6a;position:relative}
+.talon{background:var(--rojo);color:#f8ebcb;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:22px 8px;text-align:center;font-weight:600;font-size:14px;border-right:3px dashed #f1e3bd}
+.talon b{font:400 62px/1 Anton,Impact,sans-serif}.talon span{display:block}
+.cuerpo{padding:24px 24px 26px;display:flex;flex-direction:column;gap:14px}
+.cuerpo h3{font-size:clamp(27px,3vw,36px)}
+.cuerpo img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.cuerpo ul{margin:0;padding-left:20px;display:grid;gap:5px;font-size:16px}
+.cuerpo .boton{margin-top:auto;text-align:center}.cuerpo small{font-size:14px}
+.boleto.va{box-shadow:0 0 0 6px var(--rojo)}
+details{margin-top:28px;border-top:2px solid var(--tinta)}summary{cursor:pointer;font-weight:700;padding:15px 0;min-height:44px}
+details p+p{margin-top:10px}
+
+.fotos{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-top:34px}
+figure{margin:0;display:flex;flex-direction:column;gap:8px}figure img{width:100%;height:100%;object-fit:cover;flex:1;min-height:0}
+figure:first-child{grid-row:span 2}figcaption{font-size:15px;color:var(--gris)}
+
+.dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px 72px}
+ol{margin:22px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:20px}
+ol li{counter-increment:n;padding-left:54px;position:relative}ol li::before{content:counter(n);position:absolute;left:0;top:-4px;font:400 36px/1.1 Anton,Impact,sans-serif;color:#d95a4c}
+table{width:100%;border-collapse:collapse;margin-top:18px;font-size:16px}
+th{text-align:left;color:var(--gris);font-size:14px;font-weight:600}th,td{padding:9px 12px 9px 0;border-bottom:1px solid #4a3d30;vertical-align:top}
+.rojo{background:#7f251f}.rojo .dos{align-items:start}.rojo p{font-size:18px}
+.ayuda{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 44px;margin-top:30px}.ayuda h3{margin-bottom:10px}.ayuda p,.ayuda code{overflow-wrap:anywhere}
+footer{border-top:1px solid #4a3d30;padding-block:36px!important;font-size:15px;color:var(--gris)}footer p+p{margin-top:8px}
+
+@media(max-width:860px){
+.leyenda,.boletos,.dos,.ayuda{grid-template-columns:minmax(0,1fr)}
+.fotos{grid-template-columns:minmax(0,1fr)}figure:first-child{grid-row:auto}figure img{height:auto}
+}
+@media(max-width:700px){
+header{min-height:100svh}header picture img{object-position:50% 100%}
+header::after{background:linear-gradient(180deg,#0f0c0af2 25%,#0f0c0a00 62%),linear-gradient(0deg,#0f0c0a,#0f0c0a00 12%)}
+header{justify-content:flex-start}.titulo{padding-top:14px;gap:14px}
+nav{gap:0 18px;font-size:15px}
+.boleto{grid-template-columns:72px minmax(0,1fr)}.talon b{font-size:44px}.talon{font-size:13px}.cuerpo{padding:22px 18px}
+.boton{padding-inline:16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <picture><source media="(max-width:700px)" srcset="img/portada_alta.jpg"><img src="img/portada.jpg" alt="Un colectivo viejo de la línea 31, con cartel a Cementerio, frena de noche bajo la lluvia en una calle empedrada."></picture>
+  <nav aria-label="Secciones"><a href="#descargar">Descargar</a><a href="#juego">El juego</a><a href="#jugar">Cómo se juega</a><a href="#ayuda">Ayuda</a></nav>
+  <div class="titulo">
+    <h1>The Bride of San&nbsp;Nicolás</h1>
+    <p>Cada 31, una mujer vestida de novia sube al último colectivo. Siempre se baja en el cementerio.</p>
+    <a class="boton" href="#descargar">Descargar la demo</a>
+    <small>Gratis, para Windows 10 y 11</small>
+  </div>
+</header>
+<main>
+<section class="b"><div class="leyenda">
+  <h2>Nunca paga el boleto. Nunca dice una palabra.</h2>
+  <div><p>Nahuel y Pamela quieren saber quién es. La primera pista está en una habitación abandonada de San Nicolás de los Arroyos, con la puerta y la ventana tapiadas desde adentro.</p>
+  <p>Él entra con una linterna. Ella se queda abajo, sosteniendo la soga.</p></div>
+</div></section>
+
+<section class="b papel" id="descargar">
+  <h2>Elegí la versión para tu compu</h2>
+  <p>Es el mismo juego, con la misma historia. Cambian los gráficos y lo que le exige a la placa de video.</p>
+  <p id="sugerencia" hidden></p>
+  <div class="boletos">
+    <article class="boleto" id="b-completa">
+      <div class="talon"><span>Línea</span><b>31</b><span>Placa de video</span></div>
+      <div class="cuerpo">
+        <h3>Versión completa</h3>
+        <img src="img/completa.jpg" alt="El colectivo 31 visto en la versión completa, con neblina y reflejos." loading="lazy">
+        <ul><li>Para compus con placa aparte: NVIDIA GeForce, AMD Radeon RX o Intel Arc.</li><li>Se ve la neblina y el haz de la linterna en el aire.</li><li>Usa Vulkan.</li></ul>
+        <a class="boton" data-zip="TheBrideOfSanNicolas_Completa.zip" href="descargas/TheBrideOfSanNicolas_Completa.zip">Descargar completa</a>
+        <small>Archivo .zip de 154 MB</small>
+      </div>
+    </article>
+    <article class="boleto" id="b-liviana">
+      <div class="talon"><span>Línea</span><b>31</b><span>Placa integrada</span></div>
+      <div class="cuerpo">
+        <h3>Versión liviana</h3>
+        <img src="img/liviana.jpg" alt="El mismo colectivo en la versión liviana, sin neblina y con más contraste." loading="lazy">
+        <ul><li>Para notebooks y compus sin placa aparte: Intel HD, UHD o Iris, AMD Radeon Graphics o Vega.</li><li>Sin neblina y con menos detalle, para que ande más fluida.</li><li>No necesita Vulkan: usa OpenGL 3.3.</li></ul>
+        <a class="boton" data-zip="TheBrideOfSanNicolas_Liviana.zip" href="descargas/TheBrideOfSanNicolas_Liviana.zip">Descargar liviana</a>
+        <small>Archivo .zip de 154 MB</small>
+      </div>
+    </article>
+  </div>
+  <details><summary>No sé qué placa tengo</summary>
+    <p>En Windows, apretá Ctrl + Shift + Esc, entrá en Rendimiento y buscá GPU. El nombre aparece arriba a la derecha.</p>
+    <p>Si sigue la duda, bajá la liviana: funciona en las dos.</p>
+  </details>
+</section>
+
+<section class="b" id="juego">
+  <h2>Una habitación, una linterna y algo que cruje</h2>
+  <div class="fotos">
+    <figure><img src="img/ventana.jpg" alt="Nahuel trepa por la ventana de una casa con el revoque caído." loading="lazy"><figcaption>La única entrada es la ventana.</figcaption></figure>
+    <figure><img src="img/soga.jpg" alt="Nahuel sube por la pared mientras Pamela tira de la soga desde abajo." loading="lazy"><figcaption>Subís a ritmo, una mano por vez. Pamela sostiene.</figcaption></figure>
+    <figure><img src="img/linterna.jpg" alt="El haz de la linterna atraviesa la habitación a oscuras." loading="lazy"><figcaption>Adentro no hay otra luz que la tuya.</figcaption></figure>
+  </div>
+</section>
+
+<section class="b rojo"><div class="dos">
+  <h2>Antes de jugar</h2>
+  <div><p>Hay luces que titilan, gritos, sustos, ratas y bichos. Si sos sensible a los destellos, no lo juegues.</p><p style="margin-top:12px">Conviene jugar a oscuras y con auriculares.</p></div>
+</div></section>
+
+<section class="b" id="jugar"><div class="dos">
+  <div><h2>Para empezar</h2>
+  <ol><li>Descomprimí el .zip en cualquier carpeta.</li><li>Abrí <strong>TheBrideOfSanNicolas.exe</strong> con doble clic. No hay que instalar nada.</li><li>Ajustá el brillo hasta que el cuadro de la izquierda apenas se vea.</li></ol></div>
+  <div><h2>Controles</h2>
+  <table><thead><tr><th>Acción</th><th>Teclado y mouse</th><th>Joystick</th></tr></thead><tbody id="controles"></tbody></table></div>
+</div></section>
+
+<section class="b" id="ayuda" style="background:#1a1410">
+  <h2>Si algo no anda</h2>
+  <div class="ayuda">
+    <div><h3>Windows no me deja abrirlo</h3><p>Puede aparecer “Windows protegió su PC”, porque el juego no tiene firma digital. Tocá “Más información” y después “Ejecutar de todas formas”.</p></div>
+    <div><h3>Se abre y se cierra</h3><p>En la versión completa, probá con “Jugar (DirectX 12)”, que viene en la misma carpeta. Si sigue igual, actualizá la placa de video o bajá la liviana.</p></div>
+    <div><h3>Anda a los tirones</h3><p>Bajá la liviana y cerrá otros programas. En una notebook, enchufala: con batería, la placa suele trabajar más lento.</p></div>
+  </div>
+</section>
+</main>
+<footer class="b">
+  <p>The Bride of San Nicolás, demo 0.2. Hecho en Argentina con Godot. Es una obra de ficción.</p>
+  <p>La voz de la mujer es sintética. Los autores de los sonidos y modelos están en CREDITOS.md, dentro del .zip.</p>
+</footer>
+<script>
+{
+  const filas=[["Moverse","WASD o flechas","Stick izquierdo"],["Correr","Shift","RT"],["Trepar la soga","A y D, a ritmo","LB y RB"],["Linterna","F o clic derecho","Y"],["Apuntar la linterna","Mouse","Stick derecho"],["Examinar","E o clic izquierdo","A"],["Cámara en la espalda","Espacio","LB"],["Pausa","Esc","Start"]];
+  document.getElementById("controles").innerHTML=filas.map(f=>`<tr>${f.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("");
+
+  // En GitHub Pages los .zip salen de la última versión publicada (Releases) del mismo repositorio.
+  const host=location.hostname, repo=location.pathname.split("/")[1];
+  if(host.endsWith(".github.io")&&repo)
+    for(const a of document.querySelectorAll("[data-zip]"))
+      a.href=`https://github.com/${host.split(".")[0]}/${repo}/releases/latest/download/${a.dataset.zip}`;
+
+  // Sugiere una versión según la placa. Todo pasa en el navegador: no se manda nada a ningún lado.
+  const cartel=document.getElementById("sugerencia");
+  const decir=(t,id)=>{cartel.textContent=t;cartel.hidden=false;if(id)document.getElementById(id).classList.add("va")};
+  if(/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent))decir("Estás en un celular. El juego es para Windows: abrí esta página en la compu.");
+  else try{
+    const gl=document.createElement("canvas").getContext("webgl",{powerPreference:"high-performance"});
+    const ext=gl&&gl.getExtension("WEBGL_debug_renderer_info");
+    const placa=ext?String(gl.getParameter(ext.UNMASKED_RENDERER_WEBGL)):"";
+    if(/GeForce (GTX|RTX)|Quadro|Radeon(\(TM\))? (RX|Pro)|Arc(\(TM\))? [AB]\d/i.test(placa))decir("Tu compu parece tener placa de video aparte. Te conviene la versión completa.","b-completa");
+    else if(/Intel|Radeon|Vega/i.test(placa))decir("Tu compu parece usar una placa integrada. Te conviene la versión liviana.","b-liviana");
+  }catch(e){}
+}
+</script>
+</body>
+</html>
